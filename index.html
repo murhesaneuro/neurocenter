@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AMEN Asbl – Centre Neurochirurgical de Murhesa (CNM) | Neurochirurgie en RDC</title>
+<meta name="description" content="Centre Neurochirurgical de Murhesa, AMEN Asbl, Sud-Kivu, RDC. Neurochirurgie, assistance médicale urgente, imagerie médicale. Soigner, former, rechercher et servir l'humanité.">
+<link rel="canonical" href="./">
+<link rel="alternate" hreflang="fr" href="./?lang=fr">
+<link rel="alternate" hreflang="en" href="./?lang=en">
+<meta property="og:title" content="AMEN Asbl – Centre Neurochirurgical de Murhesa">
+<meta property="og:description" content="Soigner, former, rechercher et servir l'humanité.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalOrganization","name":"Assistance Médicale par Neuroscience (AMEN Asbl) – Centre Neurochirurgical de Murhesa (CNM)","email":["murhesamedicalcenter.amen@gmail.com","kapetkach2013@gmail.com"],"telephone":["+243979891438","+243994963225","+243854403144"],"address":{"@type":"PostalAddress","streetAddress":"Sous-village KAHUMI, Village KONGE I, Groupement MUDAKA, Territoire de KABARE","addressRegion":"Sud-Kivu","addressCountry":"CD"}}
+</script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#accueil">
+    <!-- Logo officiel à déposer : assets/logos/logo-amen-cnm.png -->
+    <img src="assets/logos/logo-amen-cnm.png" alt="Logo officiel AMEN Asbl – CNM" onerror="this.style.display='none'">
+    <span>AMEN Asbl – CNM</span>
+  </a>
+  <button id="burger" aria-label="Menu">☰</button>
+  <nav id="nav">
+    <a href="#accueil" data-fr="Accueil" data-en="Home">Accueil</a>
+    <a href="#apropos" data-fr="À propos de nous" data-en="About us">À propos de nous</a>
+    <a href="#services" data-fr="Nos services" data-en="Our services">Nos services</a>
+    <a href="#equipe" data-fr="Notre équipe" data-en="Our team">Notre équipe</a>
+    <a href="#activites" data-fr="Nos activités et réalisations" data-en="Activities and achievements">Nos activités et réalisations</a>
+    <a href="#actualites" data-fr="Actualités" data-en="News">Actualités</a>
+    <a href="#partenaires" data-fr="Nos partenaires" data-en="Our partners">Nos partenaires</a>
+    <a href="#contact">Contact</a>
+    <span class="lang"><button onclick="setLang('fr')">FR</button>|<button onclick="setLang('en')">EN</button></span>
+  </nav>
+</header>
+<main>
+<section id="accueil" class="hero">
+  <!-- Photo réelle du centre à déposer : assets/images/centre-murhesa.jpg -->
+  <div class="photo-placeholder" data-fr="Photographie réelle du centre à intégrer" data-en="Real photograph of the centre to be added">Photographie réelle du centre à intégrer</div>
+  <h1>ASSISTANCE MÉDICALE PAR NEUROSCIENCE (AMEN Asbl)</h1>
+  <h2 data-fr="CENTRE NEUROCHIRURGICAL DE MURHESA (CNM)" data-en="MURHESA NEUROSURGICAL CENTRE (CNM)">CENTRE NEUROCHIRURGICAL DE MURHESA (CNM)</h2>
+  <p data-fr="« Soigner, former, rechercher et servir l'humanité. »" data-en="“Care, train, research and serve humanity.”">« Soigner, former, rechercher et servir l'humanité. »</p>
+  <a class="btn" href="#apropos" data-fr="Découvrir notre institution" data-en="Discover our institution">Découvrir notre institution</a>
+  <a class="btn alt" href="#services" data-fr="Découvrir nos services" data-en="Discover our services">Découvrir nos services</a>
+</section>
+
+<section id="apropos">
+  <h2 data-fr="À propos de nous" data-en="About us">À propos de nous</h2>
+  <p data-fr="Implantée à Murhesa, dans le territoire de Kabare au Sud-Kivu, l'institution associe soins spécialisés, vocation humanitaire, formation et recherche en neurosciences."
+     data-en="Based in Murhesa, Kabare territory, South Kivu, the institution combines specialised care, a humanitarian vocation, training and research in neuroscience."></p>
+  <h3>Vision</h3>
+  <p data-fr="Devenir un centre neurochirurgical à vocation tertiaire et de référence en République démocratique du Congo, reconnu pour l'excellence des soins, l'innovation médicale, la qualité de la prise en charge des patients et le développement de l'expertise en neurochirurgie."
+     data-en="To become a tertiary referral neurosurgical centre in the Democratic Republic of Congo, recognised for excellence of care, medical innovation, quality of patient management and the development of neurosurgical expertise."></p>
+  <h3>Mission</h3>
+  <p data-fr="Soigner, former, rechercher et servir l'humanité." data-en="Care, train, research and serve humanity."></p>
+  <h3 data-fr="Devise" data-en="Motto">Devise</h3>
+  <p data-fr="Nous soignons, nous formons, nous innovons, nous partageons." data-en="We care, we train, we innovate, we share."></p>
+  <h3 data-fr="Nos domaines d'intervention" data-en="Our fields of intervention">Nos domaines d'intervention</h3>
+  <div class="grid" id="domains"></div>
+  <h3 data-fr="Nos cinq piliers" data-en="Our five pillars">Nos cinq piliers</h3>
+  <div class="grid" id="pillars"></div>
+  <h3 data-fr="Nos engagements" data-en="Our commitments">Nos engagements</h3>
+  <ul id="commitments"></ul>
+</section>
+
+<section id="services">
+  <h2 data-fr="Nos services" data-en="Our services">Nos services</h2>
+  <div class="grid" id="serviceGrid"></div>
+</section>
+
+<section id="equipe">
+  <h2 data-fr="Notre équipe" data-en="Our team">Notre équipe</h2>
+  <div id="team"></div>
+</section>
+
+<section id="activites">
+  <h2 data-fr="Nos activités et réalisations" data-en="Our activities and achievements">Nos activités et réalisations</h2>
+  <div class="grid" id="activityGrid"></div>
+</section>
+
+<section id="actualites">
+  <h2 data-fr="Actualités" data-en="News">Actualités</h2>
+  <input id="newsSearch" type="search" placeholder="Rechercher / Search">
+  <div class="grid" id="newsGrid"></div>
+</section>
+
+<section id="partenaires">
+  <h2 data-fr="Nos partenaires" data-en="Our partners">Nos partenaires</h2>
+  <div class="grid" id="partnerGrid"></div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Sous-village KAHUMI, Village KONGE I, Groupement MUDAKA, Territoire de KABARE, Province du Sud-Kivu, République démocratique du Congo.</p>
+  <p>
+    <a href="mailto:murhesamedicalcenter.amen@gmail.com">murhesamedicalcenter.amen@gmail.com</a><br>
+    <a href="mailto:kapetkach2013@gmail.com">kapetkach2013@gmail.com</a>
+  </p>
+  <p>
+    <a href="tel:+243979891438">+243 979 891 438</a><br>
+    <a href="tel:+243994963225">+243 994 963 225</a><br>
+    <a href="tel:+243854403144">+243 854 403 144</a>
+  </p>
+  <p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/33652047769?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20le%20site%20web%20du%20Centre%20Neurochirurgical%20de%20Murhesa%20%28CNM%29.%20Je%20souhaiterais%20obtenir%20des%20informations%20sur%20vos%20services.">WhatsApp : +33 652 047 769</a></p>
+  <form id="contactForm">
+    <input name="name" required placeholder="Nom et prénom / Full name">
+    <input name="email" type="email" required placeholder="Adresse électronique / Email">
+    <input name="phone" placeholder="Téléphone (facultatif) / Phone (optional)">
+    <input name="subject" required placeholder="Sujet / Subject">
+    <textarea name="body" required placeholder="Message"></textarea>
+    <label><input type="checkbox" required style="width:auto"> <span data-fr="J'accepte le traitement de mes données de contact." data-en="I consent to the processing of my contact details.">J'accepte le traitement de mes données de contact.</span></label>
+    <input name="website" style="display:none" tabindex="-1" autocomplete="off">
+    <button class="btn" data-fr="Envoyer" data-en="Send">Envoyer</button>
+    <p id="contactMsg" role="status"></p>
+  </form>
+</section>
+
+<section id="legal">
+  <h2 data-fr="Mentions légales et confidentialité" data-en="Legal notice and privacy">Mentions légales et confidentialité</h2>
+  <p data-fr="Textes à valider institutionnellement avant publication. Ce site ne collecte ni dossiers médicaux ni données de santé."
+     data-en="Texts to be institutionally validated before publication. This site collects no medical records or health data."></p>
+</section>
+</main>
+
+<footer>
+  <p id="copyright">© 2026–2027 AMEN Asbl – Centre Neurochirurgical de Murhesa. Tous droits réservés.</p>
+  <p><a href="admin.html">Administration</a></p>
+</footer>
+
+<a class="wa" target="_blank" rel="noopener" aria-label="WhatsApp +33 652 047 769"
+   href="https://wa.me/33652047769?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20le%20site%20web%20du%20Centre%20Neurochirurgical%20de%20Murhesa%20%28CNM%29.%20Je%20souhaiterais%20obtenir%20des%20informations%20sur%20vos%20services.">
+  <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.6 1.9 6.5L4 29l7.8-2c1.3.7 2.7 1 4.2 1 6.6 0 12-5.3 12-11.9S22.6 3 16 3zm5.8 16.9c-.3.8-1.6 1.6-2.2 1.6-.6.1-1.2.3-4.1-.9-3.5-1.4-5.7-5-5.9-5.2-.2-.3-1.4-1.9-1.4-3.6s.9-2.5 1.2-2.9c.3-.3.7-.4.9-.4h.7c.2 0 .5-.1.8.6l1.1 2.7c.1.2.2.5 0 .8l-.5.7-.5.6c-.2.2-.4.4-.1.8.2.4 1 1.7 2.2 2.7 1.5 1.4 2.8 1.8 3.2 2 .4.2.6.2.9-.1l1.2-1.4c.3-.4.6-.3 1-.2l2.7 1.3c.4.2.7.3.8.5 0 .1 0 .8-.3 1.6z"/></svg>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="js/supabase-config.js"></script>
+<script src="js/translations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
