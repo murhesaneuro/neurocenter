@@ -24,7 +24,7 @@ services:[
  ["Laboratoire médical","Medical laboratory","🧪"],["Imagerie médicale","Medical imaging","🩻"],["Pharmacie","Pharmacy","💊"]],
 team:[
  {fr:"Direction et administration",en:"Management and administration",members:[
-  ["Dr Charles KACHUNGUNU MATABARO","Promoteur","Promoter"],["Dr Raïssa KIZUNGU NSIMIRE","Promotrice","Promoter"],
+  ["Dr Charles KACHUNGUNU MATABARO","Promoteur","Promoter","docteur.jpg"],["Dr Raïssa KIZUNGU NSIMIRE","Promotrice","Promoter"],
   ["Dr Jean-Pierre LUBALIKA","Médecin-Directeur","Medical Director"],["Jean-Jacques SHAMSAF","Administrateur Gestionnaire et Chargé de MOSO","Managing Administrator and MOSO Officer"],
   ["Alfred MIRINDI","Coordonnateur des soins","Care Coordinator"]]},
  {fr:"Personnel médical et technique",en:"Medical and technical staff",members:[
