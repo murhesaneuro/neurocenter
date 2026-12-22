@@ -83,15 +83,21 @@ $('logoutBtn').onclick=logout;
 $('resetBtn').onclick=async()=>{const em=$('email').value;if(!em)return $('loginMsg').textContent='Entrez votre email.';
  const{error}=await sb.auth.resetPasswordForEmail(em,{redirectTo:location.href});
  $('loginMsg').textContent=error?'Erreur.':'Email de réinitialisation envoyé.'};
-$('loginForm').onsubmit=async e=>{e.preventDefault();$('loginMsg').textContent='Connexion…';
- const{data,error}=await sb.auth.signInWithPassword({email:$('email').value,password:$('password').value});
- if(error)return $('loginMsg').textContent='Email ou mot de passe incorrect.';
- user=data.user;
- const{data:p}=await sb.from('profiles').select('role,full_name').eq('id',user.id).single();
- if(!p){await logout();return $('loginMsg').textContent='Compte non autorisé. Contactez le super administrateur.'}
- role=p.role;$('who').textContent=(p.full_name||user.email)+' — '+role;
- $('loginBox').classList.add('hidden');$('app').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');
- armTimer();loadDash();loadNews();loadMessages();};
+$('loginForm').onsubmit=async e=>{e.preventDefault();
+ const msg=$('loginMsg');msg.textContent='Connexion…';
+ try{
+  if(!window.sb)throw new Error('Supabase non chargé. Rechargez la page.');
+  const email=$('email').value.trim(),password=$('password').value;
+  if(!email||!password)throw new Error('Email et mot de passe requis.');
+  const{data,error}=await sb.auth.signInWithPassword({email,password});
+  if(error)throw new Error('Email ou mot de passe incorrect.');
+  user=data.user;
+  const{data:p,[STRIPPED] sb.from('profiles').select('role,full_name').eq('id',user.id).single();
+  if(pe||!p){await logout();msg.textContent='Compte non autorisé : aucune ligne profiles pour ce compte.';return}
+  role=p.role;$('who').textContent=(p.full_name||user.email)+' — '+role;
+  $('loginBox').classList.add('hidden');$('app').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');
+  armTimer();loadDash();loadNews();loadMessages();
+ }catch(err){msg.textContent='❌ '+err.message}};
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
  ['dash','news','messages','generic','media'].forEach(t=>$('tab-'+t).classList.add('hidden'));
@@ -165,6 +171,6 @@ $('uploadBtn').onclick=async()=>{let file=$('fileInput').files[0];if(!file)retur
   listMedia();
  }catch(e){$('uploadMsg').textContent='❌ '+e.message}};
 async function listMedia(){const{data}=await sb.storage.from('media').list('',{limit:100});
- $('mediaList').innerHTML=(data||[]).map(f=>{const{data:[STRIPPED]
+ $('mediaList').innerHTML=(data||[]).map(f=>{const{data:u}=sb.storage.from('media').getPublicUrl(f.name);
  return `<p>${esc(f.name)}<br><small>${esc(u.publicUrl)}</small></p>`}).join('')}
 </script></body></html>
