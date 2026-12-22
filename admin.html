@@ -120,6 +120,7 @@ async function loadNews(){const{data}=await sb.from('news').select('*').order('c
 window.editNews=n=>{for(const k in n)if(newsForm[k])newsForm[k].value=n[k]??'';scrollTo(0,0)};
 $('newsForm').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
  if(!f.published_at)f.published_at=f.status==='published'?new Date().toISOString():null;
+ if(!f.id)delete f.id;
  const r=f.id?await sb.from('news').update(f).eq('id',f.id):await sb.from('news').insert(f);
  alert(r.error?'Erreur : '+r.error.message:'Enregistré.');e.target.reset();loadNews();loadDash()};
 async function loadMessages(){const{data}=await sb.from('contact_messages').select('*').order('created_at',{ascending:false});
@@ -136,6 +137,7 @@ async function loadGeneric(){const{data,error}=await sb.from(currentTable).selec
 window.editGen=n=>{for(const k in n)if(genForm[k])genForm[k].value=n[k]??'';genForm.is_active.checked=!!n.is_active;scrollTo(0,0)};
 $('genForm').onsubmit=async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));
  f.is_active=genForm.is_active.checked;
+ if(!f.id)delete f.id;
  const r=f.id?await sb.from(currentTable).update(f).eq('id',f.id):await sb.from(currentTable).insert(f);
  alert(r.error?'Erreur : '+r.error.message:'Enregistré.');e.target.reset();loadGeneric();loadDash()};
 const WEBP_QUALITY=0.82; // 82% : modifiable entre 0.80 et 0.85
