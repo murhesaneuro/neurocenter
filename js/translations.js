@@ -19,8 +19,8 @@ commitments:{
  en:["An institution that places its medical and humanitarian mission above the pursuit of profit alone","A facility offering a comprehensive approach combining consultation, diagnosis, treatment, hospitalisation, maternity, rehabilitation, training and research","A structure working to make specialised care more accessible to all categories of the population","An institution progressively developing its autonomy and local capacities while remaining open to partnerships","A facility that prioritises the collective interest, ethics and responsibility","An environment where medical and scientific activities are governed by ethical principles","An institution open to collaboration with national and international organisations"]},
 services:[
  ["Neurochirurgie","Neurosurgery","neuro.png"],["Chirurgie générale","General surgery","🩺"],["Urgence médicale","Medical emergency","🚑"],
- ["Cardiologie","Cardiology","❤️"],["Maternité","Maternity","🤱"],["Gynécologie-obstétrique","Gynaecology and obstetrics","🌸"],
- ["Médecine générale","General medicine","⚕️"],["Médecine interne","Internal medicine","🫀"],["Kinésithérapie","Physiotherapy","🏃"],
+ ["Cardiologie","Cardiology","cardio.png"],["Maternité","Maternity","maternite.png"],["Gynécologie-obstétrique","Gynaecology and obstetrics","obste.png"],
+ ["Médecine générale","General medicine","⚕️"],["Médecine interne","Internal medicine","interne.png"],["Kinésithérapie","Physiotherapy","kinesi.png"],
  ["Laboratoire médical","Medical laboratory","🧪"],["Imagerie médicale","Medical imaging","🩻"],["Pharmacie","Pharmacy","💊"]],
 team:[
  {fr:"Direction et administration",en:"Management and administration",members:[
