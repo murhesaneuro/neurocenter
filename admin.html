@@ -104,7 +104,7 @@ document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
  ['dash','news','messages','generic','media'].forEach(t=>$('tab-'+t).classList.add('hidden'));
  const t=b.dataset.tab;
  if(['team_members','partners','services','activities'].includes(t)){currentTable=t;$('genTitle').textContent=b.textContent;$('tab-generic').classList.remove('hidden');loadGeneric()}
- else $('tab-'+t).classList.remove('hidden');});
+ else{$('tab-'+t).classList.remove('hidden');if(t==='media')listMedia()}});
 async function count(table,f){let q=sb.from(table).select('*',{count:'exact',head:true});if(f)q=f(q);const{count}=await q;return count??0}
 async function loadDash(){const rows=[
  ['Actualités publiées',await count('news',q=>q.eq('status','published'))],
@@ -173,7 +173,12 @@ $('uploadBtn').onclick=async()=>{let file=$('fileInput').files[0];if(!file)retur
   $('uploadMsg').innerHTML='✅ Téléversé : <b>'+esc(file.name)+'</b><br>URL à copier dans le champ image : <b>'+esc(data.publicUrl)+'</b>';
   listMedia();
  }catch(e){$('uploadMsg').textContent='❌ '+e.message}};
-async function listMedia(){const{data}=await sb.storage.from('media').list('',{limit:100});
- $('mediaList').innerHTML=(data||[]).map(f=>{const u=sb.storage.from('media').getPublicUrl(f.name).data;
- return `<p>${esc(f.name)}<br><small>${esc(u.publicUrl)}</small></p>`}).join('')}
+window.deleteMedia=async name=>{if(!confirm('Supprimer définitivement ce fichier de Supabase ?\n'+name))return;
+ const{error}=await sb.storage.from('media').remove([name]);
+ if(error)return alert('Erreur : '+error.message);
+ $('uploadMsg').textContent='✅ Fichier supprimé de Supabase : '+name;listMedia()};
+async function listMedia(){const{data,error}=await sb.storage.from('media').list('',{limit:100});
+ if(error)return $('mediaList').textContent='Erreur : '+error.message;
+ $('mediaList').innerHTML=(data||[]).filter(f=>f.name!=='.emptyFolderPlaceholder').map(f=>{const u=sb.storage.from('media').getPublicUrl(f.name).data;
+ return `<p>${esc(f.name)}<br><small>${esc(u.publicUrl)}</small><br><button class="btn small danger" onclick="deleteMedia('${esc(f.name)}')">Supprimer de Supabase</button></p>`}).join('')||'<p>Aucun fichier.</p>'}
 </script></body></html>
