@@ -18,11 +18,10 @@ commitments:{
  fr:["Une institution qui place la mission médicale et humanitaire au-dessus de la recherche du seul profit","Un établissement proposant une approche globale associant consultation, diagnostic, traitement, hospitalisation, maternité, rééducation, formation et recherche","Une structure qui œuvre pour rendre les soins spécialisés plus accessibles aux différentes catégories de la population","Une institution qui développe progressivement son autonomie et ses capacités locales tout en restant ouverte aux partenariats","Un établissement qui privilégie l'intérêt collectif, l'éthique et la responsabilité","Un environnement où les activités médicales et scientifiques sont encadrées par des principes éthiques","Une institution ouverte à la collaboration avec les organisations nationales et internationales"],
  en:["An institution that places its medical and humanitarian mission above the pursuit of profit alone","A facility offering a comprehensive approach combining consultation, diagnosis, treatment, hospitalisation, maternity, rehabilitation, training and research","A structure working to make specialised care more accessible to all categories of the population","An institution progressively developing its autonomy and local capacities while remaining open to partnerships","A facility that prioritises the collective interest, ethics and responsibility","An environment where medical and scientific activities are governed by ethical principles","An institution open to collaboration with national and international organisations"]},
 services:[
- services:[
- ["Neurochirurgie","Neurosurgery","neuro.png"],["Chirurgie générale","General surgery","chirurgie.png"],["Urgence médicale","Medical emergency","urgence.png"],
- ["Cardiologie","Cardiology","cardiologie.png"],["Maternité","Maternity","maternite.png"],["Gynécologie-obstétrique","Gynaecology and obstetrics","gynecologie.png"],
- ["Médecine générale","General medicine","medecine-generale.png"],["Médecine interne","Internal medicine","medecine-interne.png"],["Kinésithérapie","Physiotherapy","kinesitherapie.png"],
- ["Laboratoire médical","Medical laboratory","laboratoire.png"],["Imagerie médicale","Medical imaging","imagerie.png"],["Pharmacie","Pharmacy","pharmacie.png"]],
+ ["Neurochirurgie","Neurosurgery","🧠"],["Chirurgie générale","General surgery","🩺"],["Urgence médicale","Medical emergency","🚑"],
+ ["Cardiologie","Cardiology","❤️"],["Maternité","Maternity","🤱"],["Gynécologie-obstétrique","Gynaecology and obstetrics","🌸"],
+ ["Médecine générale","General medicine","⚕️"],["Médecine interne","Internal medicine","🫀"],["Kinésithérapie","Physiotherapy","🏃"],
+ ["Laboratoire médical","Medical laboratory","🧪"],["Imagerie médicale","Medical imaging","🩻"],["Pharmacie","Pharmacy","💊"]],
 team:[
  {fr:"Direction et administration",en:"Management and administration",members:[
   ["Dr Charles KACHUNGUNU MATABARO","Promoteur","Promoter","docteur.jpg"],["Dr Raïssa KIZUNGU NSIMIRE","Promotrice","Promoter","promotrice.jpg"],
