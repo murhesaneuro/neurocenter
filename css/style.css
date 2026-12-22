@@ -1,18 +1,59 @@
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;color:#16324a;line-height:1.6}
-header{position:sticky;top:0;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;box-shadow:0 2px 12px #0002;z-index:10}
-.brand{display:flex;gap:10px;align-items:center;font-weight:800;color:#075a8a;text-decoration:none}.brand img{height:52px}
-nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:#16324a;text-decoration:none;font-weight:600}
-#burger{display:none;background:none;border:0;font-size:26px}
-section{padding:64px 6%}section:nth-child(even){background:#eef6fb}
-.hero{text-align:center;background:linear-gradient(135deg,#064a73,#0a7aa8);color:#fff}
-.photo-placeholder{border:2px dashed #ffffff88;border-radius:16px;padding:48px;margin:0 auto 24px;max-width:760px}
-.btn{display:inline-block;background:#0a7aa8;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;margin:6px}
-.btn.alt{background:#fff;color:#064a73}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:#fff;border-radius:16px;padding:20px;box-shadow:0 4px 18px #0001}
-.card .icon{font-size:30px}.avatar{width:90px;height:90px;border-radius:50%;background:#dceef7;display:grid;place-items:center;font-size:32px;margin:auto}
-input,textarea,select{width:100%;padding:12px;margin:7px 0;border:1px solid #b9cfdd;border-radius:10px}
-footer{background:#063a5a;color:#fff;text-align:center;padding:28px}footer a{color:#bfe6ff}
-.wa{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px #0004;z-index:20}
-.lang button{background:none;border:0;font-weight:800;cursor:pointer}
-@media(max-width:900px){#burger{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:18px}nav.open{display:flex}}
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"【entity-Inter¦canonical_name=Inter】",Arial,sans-serif;font-size:16px;color:#222;background:#fff;line-height:1.65;overflow-x:hidden}
+img{max-width:100%}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:800;color:#000060;line-height:1.2}
+header{position:fixed;top:0;left:0;right:0;z-index:100;background:#000080;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 5%;box-shadow:0 3px 14px rgba(0,0,0,.25)}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-family:"Playfair Display",Georgia,serif;font-size:20px;font-weight:800;line-height:1.15}
+.brand img{height:54px;width:auto;background:#fff;border-radius:14px;padding:4px;object-fit:contain}
+#burger{display:block;background:none;border:0;color:#fff;font-size:30px;cursor:pointer;line-height:1}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:#000080;flex-direction:column;gap:4px;padding:14px 6% 20px}
+nav.open{display:flex}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:9px 0}
+.lang{display:inline-flex;border:1.5px solid #fff;border-radius:30px;overflow:hidden;margin-top:8px;width:max-content}
+.lang button{background:transparent;color:#fff;border:0;padding:8px 18px;font:700 15px "Inter",Arial,sans-serif;cursor:pointer}
+.lang button:hover{background:#fff;color:#000080}
+main{padding-top:74px}
+section{padding:56px 6%;background:#fff}
+section:nth-child(even){background:#F5F5FF}
+section>h2{font-size:30px;color:#000080;text-align:center;margin:0 0 30px}
+section h3{font-size:24px;color:#000080}
+.hero{min-height:calc(100vh - 74px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;
+ background:linear-gradient(rgba(0,0,80,.82),rgba(0,0,100,.75)),url('../docteur.jpg') center/cover no-repeat}
+.hero .photo-placeholder{display:none}
+.hero h1{font-size:42px;color:#fff;margin:0 0 14px;text-shadow:0 2px 10px rgba(0,0,0,.55);max-width:950px}
+.hero h2{font-size:28px;color:#fff;margin:0 0 16px;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.hero p{font-size:18px;color:#fff;max-width:820px;text-shadow:0 1px 6px rgba(0,0,0,.5)}
+.btn{display:inline-block;background:#000080;color:#fff;font:700 16px "Inter",Arial,sans-serif;padding:14px 28px;border:2px solid #000080;border-radius:30px;text-decoration:none;cursor:pointer;margin:8px 6px;transition:.25s}
+.btn:hover{background:#000060;transform:translateY(-2px)}
+.hero .btn{background:#000080;border-color:#fff}
+.hero .btn.alt{background:#fff;color:#000080}
+.grid{display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:#fff;border-radius:15px;padding:24px;box-shadow:0 5px 20px rgba(0,0,80,.12);overflow-wrap:break-word}
+.card h4{font-family:"Playfair Display",Georgia,serif;font-size:21px;color:#000080;margin:10px 0 8px}
+.card .icon{font-size:34px}
+.card a{color:#000080;font-weight:700}
+.avatar{width:110px;height:110px;border-radius:50%;background:#F5F5FF;color:#000080;display:grid;place-items:center;font:800 34px "Playfair Display",Georgia,serif;margin:0 auto}
+.photo-placeholder{border:2px dashed #00008055;border-radius:15px;padding:34px 14px;text-align:center;color:#000080}
+input,textarea,select{width:100%;padding:13px 15px;margin:7px 0;border:1.5px solid #c9c9e8;border-radius:12px;font:400 16px "Inter",Arial,sans-serif;color:#222;background:#fff}
+input:focus,textarea:focus{outline:2px solid #000080}
+ul{padding-left:22px}
+footer{background:#000080;color:#fff;text-align:center;padding:30px 6%}
+footer a{color:#fff;font-weight:600}
+.wa{position:fixed;right:18px;bottom:18px;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35);z-index:101}
+@media(min-width:768px){
+ body{font-size:17px}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ section>h2{font-size:38px}
+ .hero h1{font-size:64px}
+ .hero p{font-size:20px}
+}
+@media(min-width:1024px){
+ #burger{display:none}
+ nav{display:flex;position:static;flex-direction:row;align-items:center;gap:20px;padding:0;background:transparent}
+ nav a{padding:0;font-size:15px}
+ .lang{margin-top:0}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ section{padding:72px 8%}
+}
