@@ -25,14 +25,14 @@ services:[
 team:[
  {fr:"Direction et administration",en:"Management and administration",members:[
   ["Dr Charles KACHUNGUNU MATABARO","Promoteur","Promoter","docteur.jpg"],["Dr Raïssa KIZUNGU NSIMIRE","Promotrice","Promoter","promotrice.jpg"],
-  ["Dr Jean-Pierre LUBALIKA","Médecin-Directeur","Medical Director"],["Jean-Jacques SHAMSAF","Administrateur Gestionnaire et Chargé de MOSO","Managing Administrator and MOSO Officer"],
+  ["Dr Jean-Pierre LUBALIKA","Médecin-Directeur","Medical Director"],["Jean-Jacques SHAMSAF","Administrateur Gestionnaire et Chargé de MOSO","Managing Administrator and MOSO Officer","shamsaf.jpg"],
   ["Alfred MIRINDI","Coordonnateur des soins","Care Coordinator"]]},
  {fr:"Personnel médical et technique",en:"Medical and technical staff",members:[
-  ["Pascal LUTUNDO","Technicien de laboratoire","Laboratory technician"],["Antoinette SHABANGA","Accoucheuse","Midwife"],
-  ["Espérance AWA MIRINDI","Accoucheuse","Midwife"],["LEA MUSAFIRI Rachel","Accoucheuse","Midwife"],
+  ["Pascal LUTUNDO","Technicien de laboratoire","Laboratory technician","pascal.jpg"],["Antoinette SHABANGA","Accoucheuse","Midwife"],
+  ["Espérance AWA MIRINDI","Accoucheuse","Midwife","awa.jpg"],["LEA MUSAFIRI Rachel","Accoucheuse","Midwife","lea.jpg"],
   ["Glorieuse SIFA MULUNGILWA","Anesthésiste","Anaesthetist"],["NZIGIRE MUNGANGA Justine","Caissière","Cashier"]]},
  {fr:"Personnel de soutien",en:"Support staff",members:[
-  ["KASANDA MWEZE Delphin","Ouvrier polyvalent","Multi-skilled worker"],["BIRINGANINE BIRINDWA","Ouvrier de surface","Surface worker"],
+  ["KASANDA MWEZE Delphin","Ouvrier polyvalent","Multi-skilled worker"],["BIRINGANINE BIRINDWA","Ouvrier de surface","Surface worker","biringanine.jpg"],
   ["Florence MUNGANGA","Ouvrier de surface","Surface worker"],["FURAHA Jeanne","Ouvrier de surface","Surface worker"]]}],
 activities:[
  {fr:["Campagnes de chirurgie humanitaire gratuite","Présentation, dates, objectifs, photographies authentiques, vidéos, résultats documentés et rapports seront publiés après validation."],
