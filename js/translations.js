@@ -20,8 +20,8 @@ commitments:{
 services:[
  ["Neurochirurgie","Neurosurgery","neuro.png"],["Chirurgie générale","General surgery","🩺"],["Urgence médicale","Medical emergency","🚑"],
  ["Cardiologie","Cardiology","cardio.png"],["Maternité","Maternity","maternite.png"],["Gynécologie-obstétrique","Gynaecology and obstetrics","obste.png"],
- ["Médecine générale","General medicine","⚕️"],["Médecine interne","Internal medicine","interne.png"],["Kinésithérapie","Physiotherapy","kinesi.png"],
- ["Laboratoire médical","Medical laboratory","🧪"],["Imagerie médicale","Medical imaging","🩻"],["Pharmacie","Pharmacy","💊"]],
+ ["Médecine générale","General medicine","general.png"],["Médecine interne","Internal medicine","interne.png"],["Kinésithérapie","Physiotherapy","kinesi.png"],
+ ["Laboratoire médical","Medical laboratory","labo.png"],["Imagerie médicale","Medical imaging","imagerie.png"],["Pharmacie","Pharmacy","pharma.png"]],
 team:[
  {fr:"Direction et administration",en:"Management and administration",members:[
   ["Dr Charles KACHUNGUNU MATABARO","Promoteur","Promoter","docteur.jpg"],["Dr Raïssa KIZUNGU NSIMIRE","Promotrice","Promoter","promotrice.jpg"],
