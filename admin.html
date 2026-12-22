@@ -20,10 +20,10 @@ table{width:100%;border-collapse:collapse}td,th{padding:9px;border-bottom:1px so
 <div class="wrap">
 <section class="panel" id="loginBox">
 <h2 style="color:#000080">Administration</h2>
-<form id="loginForm">
-<input id="email" type="email" required placeholder="Email">
-<input id="password" type="password" required placeholder="Mot de passe / Password" autocomplete="current-password">
-<button class="btn" style="width:100%">Se connecter / Sign in</button>
+<form id="loginForm" novalidate>
+<input id="email" type="text" inputmode="email" autocomplete="username" placeholder="Email">
+<input id="password" type="password" placeholder="Mot de passe / Password" autocomplete="current-password">
+<button type="button" class="btn" style="width:100%" onclick="doLogin()">Se connecter / Sign in</button>
 <p id="loginMsg" role="status"></p>
 </form>
 <button class="btn alt" id="resetBtn" style="border-color:#000080">Mot de passe oublié / Forgot password</button>
@@ -83,7 +83,7 @@ $('logoutBtn').onclick=logout;
 $('resetBtn').onclick=async()=>{const em=$('email').value;if(!em)return $('loginMsg').textContent='Entrez votre email.';
  const{error}=await sb.auth.resetPasswordForEmail(em,{redirectTo:location.href});
  $('loginMsg').textContent=error?'Erreur.':'Email de réinitialisation envoyé.'};
-$('loginForm').onsubmit=async e=>{e.preventDefault();
+window.doLogin=async()=>{
  const msg=$('loginMsg');msg.textContent='Connexion…';
  try{
   if(!window.sb)throw new Error('Supabase non chargé. Rechargez la page.');
@@ -92,12 +92,13 @@ $('loginForm').onsubmit=async e=>{e.preventDefault();
   const{data,error}=await sb.auth.signInWithPassword({email,password});
   if(error)throw new Error('Email ou mot de passe incorrect.');
   user=data.user;
-  const{data:p,[STRIPPED] sb.from('profiles').select('role,full_name').eq('id',user.id).single();
+  const res=await sb.from('profiles').select('role,full_name').eq('id',user.id).single();const p=res.data,pe=res.error;
   if(pe||!p){await logout();msg.textContent='Compte non autorisé : aucune ligne profiles pour ce compte.';return}
   role=p.role;$('who').textContent=(p.full_name||user.email)+' — '+role;
   $('loginBox').classList.add('hidden');$('app').classList.remove('hidden');$('logoutBtn').classList.remove('hidden');
   armTimer();loadDash();loadNews();loadMessages();
  }catch(err){msg.textContent='❌ '+err.message}};
+$('loginForm').onsubmit=e=>{e.preventDefault();doLogin()};
 document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('#tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
  ['dash','news','messages','generic','media'].forEach(t=>$('tab-'+t).classList.add('hidden'));
@@ -171,6 +172,6 @@ $('uploadBtn').onclick=async()=>{let file=$('fileInput').files[0];if(!file)retur
   listMedia();
  }catch(e){$('uploadMsg').textContent='❌ '+e.message}};
 async function listMedia(){const{data}=await sb.storage.from('media').list('',{limit:100});
- $('mediaList').innerHTML=(data||[]).map(f=>{const{data:u}=sb.storage.from('media').getPublicUrl(f.name);
+ $('mediaList').innerHTML=(data||[]).map(f=>{const u=sb.storage.from('media').getPublicUrl(f.name).data;
  return `<p>${esc(f.name)}<br><small>${esc(u.publicUrl)}</small></p>`}).join('')}
 </script></body></html>
