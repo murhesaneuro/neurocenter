@@ -5,7 +5,7 @@ function setLang(l){lang=l;localStorage.setItem('cnm-lang',l);document.documentE
  $('copyright').textContent=l==='fr'?'© 2026–2027 AMEN Asbl – Centre Neurochirurgical de Murhesa. Tous droits réservés.':'© 2026–2027 AMEN Asbl – Murhesa Neurosurgical Center. All rights reserved.';
  render();}
 function render(){const d=window.CNM;
- $('domains').innerHTML=d.domains.map(x=>`<article class="card"><div class="icon">${x.icon}</div><h4>${esc(x[lang])}</h4></article>`).join('');
+  $('domains').innerHTML=d.domains.map(x=>{const ic=/\.(png|jpe?g|webp|svg)$/i.test(x.icon||'')?`<img src="${esc(x.icon)}" alt="" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:12px;display:block" onerror="this.style.display='none'">`:'';return `<article class="card"><div class="icon">${ic}</div><h4>${esc(x[lang])}</h4></article>`}).join('');
  $('pillars').innerHTML=d.pillars.map(x=>`<article class="card"><div class="icon">${x.icon}</div><h4>${esc(x[lang][0])}</h4><p>${esc(x[lang][1])}</p></article>`).join('');
  $('commitments').innerHTML=d.commitments[lang].map(x=>`<li>${esc(x)}</li>`).join('');
  $('serviceGrid').innerHTML=d.services.map(s=>{const ic=/\.(png|jpe?g|webp|svg)$/i.test(s[2]||'')?`<img src="${esc(s[2])}" alt="${esc(s[0])}" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:12px;display:block" onerror="this.style.display='none'">`:'';return `<article class="card"><div class="icon">${ic}</div><h4>${esc(lang==='fr'?s[0]:s[1])}</h4><a href="#contact">${lang==='fr'?'Contacter le centre':'Contact the centre'}</a></article>`}).join('');
